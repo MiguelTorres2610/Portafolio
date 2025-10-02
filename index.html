@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Mi Portafolio</title>
+  </head>
+  <body>
+    <!-- HEADER / NAVBAR -->
+    <header>
+      <div class="contenedor-header">
+        <div class="logo">
+          <h3 id="Logo ByteSolucions">Miguel Torres</h3>
+        </div>
+        <nav class="menu-navegacion" id="menu">
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li class="boton-cta"><a href="https://wa.me/50558746918?text=Hola%20Miguel,%20quiero%20más%20información%20sobre%20tus%20servicios." >Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      </div>
+    </header>
+
+    <!-- HERO / INICIO -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-left">
+        <h1 class="slide-izq">Hola!! Soy Miguel Torres</h1>
+        <h2 class="slide-der">Desarrollador Web Freelancer</h2>
+<p class="fade-abajo">
+  Apasionado por transformar ideas en soluciones digitales modernas, 
+  combinando creatividad y tecnología para desarrollar proyectos 
+  funcionales, atractivos y fáciles de usar.
+</p>
+
+        <div class="hero-buttons fade-in">
+          <a href="docs/CV Miguel Torres.pdf" class="btn btn-secondary" download>Descargar CV</a>
+        </div>
+      </div>
+
+      <div class="hero-right fade-in">
+        <img src="img/Foto de perfil.jpg" alt="Mi Foto" class="hero-foto" />
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="sobre-mi-section">
+      <div class="sobre-mi-container">
+        <h2 class="titulo-seccion fade-in">Sobre mí</h2>
+        <p class="intro-sobre-mi fade-abajo">
+          Soy un <strong>desarrollador web creativo</strong> con pasión por el
+          diseño moderno y la optimización de experiencias digitales. Me encanta
+          transformar ideas en proyectos reales que combinan estética y
+          funcionalidad.
+        </p>
+
+        <div class="sobre-mi-cards">
+          <div class="card-sobre-mi fade-abajo">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Desarrollo Web</h3>
+            <p>Construyo sitios responsivos con HTML, CSS y JavaScript, optimizados para todo dispositivo.</p>
+          </div>
+
+          <div class="card-sobre-mi fade-abajo">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Optimización</h3>
+            <p>Me enfoco en la velocidad y el rendimiento, logrando páginas ligeras y rápidas.</p>
+          </div>
+
+          <div class="card-sobre-mi fade-abajo">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Diseño UI/UX</h3>
+            <p>Experiencias intuitivas con un balance entre estética y facilidad de uso.</p>
+          </div>
+
+          <div class="card-sobre-mi fade-abajo">
+            <i class="fa-solid fa-plug"></i>
+            <h3>Integraciones</h3>
+            <p>Conecto APIs y servicios externos para hacer sitios más dinámicos y completos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="habilidades-section">
+      <h2 class="titulo-seccion fade-in">Habilidades</h2>
+      <div class="grid-servicios">
+        <div class="tarjeta-servicio fade-abajo">
+          <i class="fab fa-html5 icono"></i>
+          <h3>HTML</h3>
+          <p>Experto en estructurar contenido web de manera semántica y accesible.</p>
+          <div class="barra-progreso"><div data-progreso="95"></div></div>
+        </div>
+
+        <div class="tarjeta-servicio fade-abajo">
+          <i class="fab fa-css3-alt icono"></i>
+          <h3>CSS</h3>
+          <p>Diseño de interfaces atractivas y responsivas utilizando técnicas avanzadas de CSS.</p>
+          <div class="barra-progreso"><div data-progreso="90"></div></div>
+        </div>
+
+        <div class="tarjeta-servicio fade-abajo">
+          <i class="fab fa-js-square icono"></i>
+          <h3>JavaScript</h3>
+          <p>Desarrollo de funcionalidades interactivas y dinámicas en el front-end.</p>
+          <div class="barra-progreso"><div data-progreso="85"></div></div>
+        </div>
+
+      <div class="tarjeta-servicio fade-abajo">
+        <i class="fab fa-wordpress icono"></i>
+        <h3>WordPress</h3>
+        <p>
+          Creación y personalización de sitios web profesionales utilizando WordPress, optimizados para velocidad y usabilidad.
+        </p>
+        <div class="barra-progreso"><div data-progreso="80"></div></div>
+      </div>
+      </section>
+
+<!-- PROYECTOS -->
+<section id="proyectos" class="proyectos-section">
+  <h2 class="titulo-proyectos fade-in">Proyectos</h2>
+  <div class="grid-proyectos">
+    <div class="tarjeta-proyecto slide-izq">
+      <img src="img/Foto 1.png" alt="Proyecto 1" class="proyecto-img" />
+      <h3>ByteSolucions</h3>
+      <p>
+        ByteSolucions es una empresa dedicada al desarrollo web, creando sitios modernos,
+        funcionales y adaptados a las necesidades de cada cliente.
+      </p>
+    </div>
+    <div class="tarjeta-proyecto slide-der">
+      <img src="img/Foto 2.png" alt="Proyecto 2" class="proyecto-img" />
+      <h3>NovaShop</h3>
+      <p>
+        NovaShop es una tienda online moderna con un diseño minimalista y fácil de usar,
+        que ofrece una experiencia de compra rápida y atractiva.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto-section">
+      <h2 class="fade-in">Contacto</h2>
+      <p class="fade-in">¿Listo para llevar tu proyecto al siguiente nivel? Hablemos sobre cómo puedo ayudarte a alcanzar tus objetivos digitales.</p>
+      <form id="contactForm" class="fade-in">
+        <input type="text" placeholder="Nombre" required />
+        <input type="email" placeholder="Correo electrónico" required />
+        <textarea placeholder="Mensaje" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </form>
+      <div class="social-icons fade-in">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-col">
+        <h4>Miguel Torres</h4>
+        <p>© 2025 Miguel Torres Todos los derechos reservados</p>
+      </div>
+      <div class="footer-col">
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p><i class="fa-regular fa-envelope"></i> Guadamuzmiguel06@gmail.com</p>
+        <p><i class="fa-regular fa-circle-user"></i> +505 5874-6918</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sígueme</h4>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+      const menuToggle = document.getElementById("menu-toggle");
+      const menu = document.getElementById("menu");
+      menuToggle.addEventListener("click", () => {
+        menu.classList.toggle("activo");
+      });
+      document.querySelectorAll(".menu-navegacion a").forEach((link) => {
+        link.addEventListener("click", () => menu.classList.remove("activo"));
+      });
+
+      // Animaciones al hacer scroll
+      const elementosAnimados = document.querySelectorAll(".fade-abajo, .fade-in, .slide-izq, .slide-der");
+
+      function mostrarScroll() {
+        let scrollTop = document.documentElement.scrollTop;
+        elementosAnimados.forEach((el) => {
+          let alturaElemento = el.offsetTop;
+          if (alturaElemento - 500 < scrollTop) {
+            el.classList.add("activo");
+            // Activar barras de progreso
+            let barra = el.querySelector(".barra-progreso div");
+            if (barra) {
+              let valor = barra.getAttribute("data-progreso");
+              barra.style.width = valor + "%";
+            }
+          }
+        });
+      }
+
+      window.addEventListener("scroll", mostrarScroll);
+    </script>
+
+    <script>
+  window.addEventListener("load", () => {
+    const animInicio = document.querySelectorAll("#inicio .fade-abajo, #inicio .fade-in, #inicio .slide-izq, #inicio .slide-der");
+    animInicio.forEach(el => el.classList.add("activo"));
+  });
+</script>
+
+  </body>
+</html>
