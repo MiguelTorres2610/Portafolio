@@ -1,59 +1,52 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <title>Mi Portafolio</title>
-  </head>
-  <body>
-    <!-- HEADER / NAVBAR -->
-    <header>
-      <div class="contenedor-header">
-        <div class="logo">
-          <h3 id="Logo ByteSolucions">Miguel Torres</h3>
-        </div>
-        <nav class="menu-navegacion" id="menu">
-          <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#sobre-mi">Sobre mí</a></li>
-            <li><a href="#habilidades">Habilidades</a></li>
-            <li><a href="#proyectos">Proyectos</a></li>
-            <li class="boton-cta"><a href="https://wa.me/50558746918?text=Hola%20Miguel,%20quiero%20más%20información%20sobre%20tus%20servicios." >Contacto</a></li>
-          </ul>
-        </nav>
-        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <title>Mi Portafolio</title>
+</head>
+<body>
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <div class="contenedor-header">
+      <div class="logo">
+        <h3 id="Logo ByteSolucions">Miguel Torres</h3>
       </div>
-    </header>
+      <nav class="menu-navegacion" id="menu">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li class="boton-cta"><a href="https://wa.me/50558746918?text=Hola%20Miguel,%20quiero%20más%20información%20sobre%20tus%20servicios.">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    </div>
+  </header>
 
-    <!-- HERO / INICIO -->
-    <section id="inicio" class="hero-section">
-      <div class="hero-left">
-        <h1 class="slide-izq">Hola!! Soy Miguel Torres</h1>
-        <h2 class="slide-der">Desarrollador Web Freelancer</h2>
-<p class="fade-abajo">
-  Apasionado por transformar ideas en soluciones digitales modernas, 
-  combinando creatividad y tecnología para desarrollar proyectos 
-  funcionales, atractivos y fáciles de usar.
-</p>
-
-        <div class="hero-buttons fade-in">
-          <a href="docs/CV Miguel Torres.pdf" class="btn btn-secondary" download>Descargar CV</a>
-        </div>
+  <!-- HERO / INICIO -->
+  <section id="inicio" class="hero-section">
+    <canvas id="particles"></canvas> <!-- Fondo partículas -->
+    <div class="hero-left">
+      <h1 class="slide-izq neon-text">Hola!! Soy Miguel Torres</h1>
+      <h2 class="slide-der neon-text">Desarrollador Web Freelancer</h2>
+      <p class="fade-abajo">
+        Apasionado por transformar ideas en soluciones digitales modernas, 
+        combinando creatividad y tecnología para desarrollar proyectos 
+        funcionales, atractivos y fáciles de usar.
+      </p>
+      <div class="hero-buttons fade-in">
+        <a href="docs/CV Miguel Torres.pdf" class="btn btn-secondary" download>Descargar CV</a>
       </div>
-
-      <div class="hero-right fade-in">
-        <img src="img/Foto de perfil.jpg" alt="Mi Foto" class="hero-foto" />
-      </div>
-    </section>
+    </div>
+    <div class="hero-right fade-in">
+      <img src="img/Foto de perfil.jpg" alt="Mi Foto" class="hero-foto" />
+    </div>
+  </section>
 
     <!-- SOBRE MÍ -->
     <section id="sobre-mi" class="sobre-mi-section">
@@ -131,7 +124,7 @@
 
 <!-- PROYECTOS -->
 <section id="proyectos" class="proyectos-section">
-  <h2 class="titulo-proyectos fade-in">Proyectos</h2>
+  <h1 class="titulo-proyectos fade-in">Proyectos</h1>
   <div class="grid-proyectos">
     <div class="tarjeta-proyecto slide-izq">
       <img src="img/Foto 1.png" alt="Proyecto 1" class="proyecto-img" />
@@ -237,6 +230,8 @@
     animInicio.forEach(el => el.classList.add("activo"));
   });
 </script>
+
+<script src="main.js"></script>
 
   </body>
 </html>
